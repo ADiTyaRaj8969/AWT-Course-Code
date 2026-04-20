@@ -1,0 +1,25 @@
+.clock {
+  padding: 40px 60px;
+  background: linear-gradient(135deg, #2c2c54, #474787);
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+}
+
+.time {
+  font-size: 4rem;
+  font-weight: 200;
+  font-family: 'Courier New', monospace;
+  letter-spacing: 4px;
+}
+
+.ampm {
+  font-size: 1.5rem;
+  color: #aaa;
+  margin-left: 10px;
+}
+
+.date {
+  margin-top: 15px;
+  font-size: 1.1rem;
+  color: #ccc;
+}
